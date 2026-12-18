@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #17324f;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+::selection {
+  background: #dbeafe;
+  color: #173b66;
+}
+
+.font-heading {
+  font-family: 'Manrope', sans-serif;
+}
+
+.container-width {
+  width: min(1180px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.045) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+.hero-glow {
+  background: radial-gradient(
+    circle,
+    rgba(37, 99, 235, 0.13),
+    transparent 70%
+  );
+}
+
+.soft-shadow {
+  box-shadow: 0 16px 50px rgba(23, 59, 102, 0.08);
+}
+
+.card-shadow {
+  box-shadow: 0 5px 24px rgba(23, 59, 102, 0.055);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+.float-animation {
+  animation: float 4s ease-in-out infinite;
+}
+
+@media (max-width: 640px) {
+  .container-width {
+    width: min(100% - 28px, 1180px);
+  }
+}
